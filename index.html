@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Flex Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: white;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      justify-content: center;
+    }
+
+    .box {
+      border: 3px solid black;
+    }
+
+    /* Desktop layout */
+    @media (min-width: 768px) {
+      .box1 { background: #a55a00; flex: 2 1 30%; height: 150px; }
+      .box2 { background: yellow; flex: 1 1 15%; height: 150px; }
+      .box3 { background: #a55a00; flex: 1 1 20%; height: 75px; }
+      .box4 { background: yellow; flex: 1 1 20%; height: 75px; }
+      .box5 { background: purple; flex: 1 1 20%; height: 150px; }
+      .box6 { background: crimson; flex: 2 1 30%; height: 150px; }
+      .box7 { background: lime; flex: 1 1 10%; height: 75px; }
+      .box8 { background: deepskyblue; flex: 2 1 30%; height: 225px; }
+      .box9 { background: mediumvioletred; flex: 2 1 30%; height: 225px; }
+      .box10 { background: purple; flex: 1 1 30%; height: 150px; }
+      .box11 { background: limegreen; flex: 1 1 30%; height: 50px; }
+      .box12 { background: deepskyblue; flex: 1 1 30%; height: 75px; }
+      .box13 { background: purple; flex: 1 1 30%; height: 50px; }
+      .box14 { background: darkgreen; flex: 1 1 30%; height: 50px; }
+      .box15 { background: darkgreen; flex: 1 1 25%; height: 125px; }
+    }
+
+    /* Mobile layout */
+    @media (max-width: 767px) {
+      .box {
+        width: 100%;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+    <div class="box box5"></div>
+    <div class="box box6"></div>
+    <div class="box box7"></div>
+    <div class="box box8"></div>
+    <div class="box box9"></div>
+    <div class="box box10"></div>
+    <div class="box box11"></div>
+    <div class="box box12"></div>
+    <div class="box box13"></div>
+    <div class="box box14"></div>
+    <div class="box box15"></div>
+  </div>
+
+</body>
+</html>
